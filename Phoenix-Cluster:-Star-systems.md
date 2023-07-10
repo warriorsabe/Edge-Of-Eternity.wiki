@@ -2,14 +2,14 @@
 
 List of stellar bodies:
 - Terminus
- - Eterna
+- Eterna
 - Pyros
 - Banshee
- - Wight
+- Wight
 - Epoch
- - Eon
+- Eon
 - Neith
- - Set
+- Set
 - Elidas
 - Guardian
- - Oblivion
+- Oblivion
